@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Send Message (POST)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    
+    <div class="bg-white p-8 rounded-2xl shadow-lg w-full max-w-md">
+        <h1 class="text-2xl font-bold mb-4 text-gray-800">Send Message (POST)</h1>
+        
+        <input type="text" id="msg" placeholder="Type a message..." 
+               class="w-full border p-2 rounded-lg mb-4 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        
+        <button id="btnSend" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition duration-200 disabled:opacity-50">
+            Send
+        </button>
+
+        <div id="status" class="mt-4 text-gray-600 italic">...</div>
+
+        <pre id="output" class="mt-4 p-4 bg-gray-50 rounded-lg text-xs overflow-auto max-h-40"></pre>
+
+        <button id="btnClear" class="mt-4 text-sm text-red-500 hover:underline">Clear</button>
+    </div>
+
+    <script src="./app.js" defer></script>
+</body>
+</html>
